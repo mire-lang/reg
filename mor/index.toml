@@ -11,7 +11,25 @@ source = "github"
 repository = "https://github.com/Evelynx-Dev/Kioto-1.git"
 commit = "a44b141"
 abi = "mire"
-status = "catalog-only"
+status = "beta"
+
+[[package]]
+name = "kioto"
+version = "3.0.0-beta"
+source = "github"
+repository = "https://github.com/Evelynx-Dev/Kioto-1.git"
+commit = "ddc2063"
+abi = "mire"
+status = "beta"
+
+[[package]]
+name = "mire"
+version = "2.0.0-beta"
+source = "github"
+repository = "https://github.com/mire-lang/mire-lib.git"
+commit = "e2f554289d398785f271a48fa7535c71a14813a6"
+abi = "mire"
+status = "beta"
 
 [[package]]
 name = "mire"
@@ -57,3 +75,12 @@ repository = "https://github.com/Evelynx-Dev/Avenys-rust.git"
 commit = "07c08ec"
 abi = "mire"
 status = "catalog-only"
+
+[[package]]
+name = "avenys"
+version = "4.4.9-beta"
+source = "github"
+repository = "https://github.com/mire-lang/Avenys-rust.git"
+commit = "a957435"
+abi = "mire"
+status = "beta"

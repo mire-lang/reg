@@ -14,3 +14,19 @@ authoritative over publish metadata.
 
 The registry format is directory-based so the index, package versions and
 signatures can be updated independently without rewriting one large file.
+
+## This is not the published registry
+
+The packages of the ecosystem are installed from the registry that
+[mire-lang/libs](https://github.com/mire-lang/libs) publishes: its `reg/`
+directory holds the index, the signature and the document that names the
+key. That is the registry a client adds with `owl reg add` and syncs with
+`owl reg sync`, and it is the one the installations are tested against.
+
+The fixture of this repository is the older format of the protocol — a
+`[[package]]` entry with a `status`, a `repository` and a `commit` — and
+the current Owl reads the newer one, the `[[packages]]` entry with a
+`method`, a `repo`, a `ref` and an `install_path`. The fixture is kept for
+the tests of the resolution of the dependencies, and its signature was
+made with a key that is not the one of the published registry.
+
