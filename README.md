@@ -27,6 +27,8 @@ The fixture of this repository is the older format of the protocol — a
 `[[package]]` entry with a `status`, a `repository` and a `commit` — and
 the current Owl reads the newer one, the `[[packages]]` entry with a
 `method`, a `repo`, a `ref` and an `install_path`. The fixture is kept for
-the tests of the resolution of the dependencies, and its signature was
-made with a key that is not the one of the published registry.
+the tests of the resolution of the dependencies, and its index is signed
+with the key of the organization, the same key the published registry uses.
+The key is in `registry.json`, under `public-key-raw`, and it verifies the
+signature of `mor/index.toml` in `mor/index.sig`.
 
